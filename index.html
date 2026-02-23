@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Result Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Result Management System</h1>
+
+        <!-- Student Name -->
+        <label>Student Name:</label>
+        <input type="text" id="name" placeholder="Enter Student Name">
+
+        <!-- Subject Marks -->
+        <label>Subject 1 Marks:</label>
+        <input type="number" id="sub1" placeholder="Enter Marks">
+
+        <label>Subject 2 Marks:</label>
+        <input type="number" id="sub2" placeholder="Enter Marks">
+
+        <label>Subject 3 Marks:</label>
+        <input type="number" id="sub3" placeholder="Enter Marks">
+
+        <!-- Button -->
+        <button onclick="calculateResult()">Calculate Result</button>
+
+        <!-- Result Display -->
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
